@@ -1,0 +1,51 @@
+
+# Visual Studio
+.vs/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+[Bb]in/
+[Oo]bj/
+*.sln
+*.suo
+*.user
+*.vcxproj.user
+*.pdb
+*.ilk
+*.pch
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.idb
+*.ipch
+*.tlog/
+*.lastbuildstate
+
+# VS Code
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# CMake
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Generated images
+*.bmp
+*.png
+*.jpg
+*.jpeg
+
+# OS files
+.DS_Store
+Thumbs.db
