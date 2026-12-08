@@ -3,6 +3,9 @@
 
 A C++20 raster graphics library, developed from scratch.
 
+
+[![Build Status](https://github.com/marekholik/CRaster/actions/workflows/build.yml/badge.svg)](https://github.com/marekholik/CRaster/actions/workflows/build.yml)
+
 ## Current Features
 
 - Bitmap pixel storage
@@ -33,3 +36,10 @@ A C++20 raster graphics library, developed from scratch.
 ## Status
 
 Pre-alpha. Stopped development.
+
+## Try It Out!
+
+- The sample main.cpp file is for experiments, try your own images!
+
+- Build using Visual Studio
+- Build using build.bat in the Developer Command Prompt for VS

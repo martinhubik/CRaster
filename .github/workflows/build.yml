@@ -1,0 +1,33 @@
+
+name: CRaster Build
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Windows x64 Release
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Build CRaster
+        run: >
+          msbuild CRaster_Pre-Alpha/CRaster_Pre-Alpha.vcxproj
+          /m
+          /p:Configuration=Release
+          /p:Platform=x64
+          /verbosity:minimal
