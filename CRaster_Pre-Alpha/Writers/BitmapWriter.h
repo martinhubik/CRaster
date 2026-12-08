@@ -8,6 +8,7 @@ class BitmapWriter
     public:
         static void save(const Bitmap& bitmap, const std::string& fileName);
 
+    private:
         #pragma pack(push, 1)
         struct BitmapFileHeader{
             std::uint16_t type;
@@ -31,5 +32,4 @@ class BitmapWriter
             std::uint32_t colorsImportant;
         };
         #pragma pack(pop)
-    private:
 };
