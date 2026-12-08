@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CRaster_Pre-Alpha/CRaster_Pre-Alpha.vcxproj" />
+  <Project Path="CRaster_Pre-Alpha/CRaster_Pre-Alpha.vcxproj" Id="915fb768-11c3-40d5-8026-5604e27a589e" />
 </Solution>
