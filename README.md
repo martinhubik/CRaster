@@ -4,7 +4,7 @@
 A C++20 raster graphics library, developed from scratch.
 
 
-[![Build Status](https://github.com/marekholik/CRaster/actions/workflows/build.yml/badge.svg)](https://github.com/marekholik/CRaster/actions/workflows/build.yml)
+[![Build Status](https://github.com/martinhubik/CRaster/actions/workflows/build.yml/badge.svg)](https://github.com/martinhubik/CRaster/actions/workflows/build.yml)
 
 ## Current Features
 
