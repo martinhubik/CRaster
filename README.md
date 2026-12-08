@@ -33,3 +33,7 @@ A C++20 raster graphics library, developed from scratch.
 ## Status
 
 Pre-alpha. Stopped development.
+
+## Try It Out!
+
+- The sample main.cpp file is for experiments, try your own images!
